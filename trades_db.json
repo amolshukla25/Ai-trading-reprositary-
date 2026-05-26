@@ -1,0 +1,32 @@
+[
+  {
+    "trade_id": "TRD-84091",
+    "symbol": "RELIANCE",
+    "side": "BUY",
+    "qty": 50,
+    "entry_price": 2840.50,
+    "exit_price": 2850.00,
+    "pnl": 475.00,
+    "timestamp": "2026-05-25T16:45:00.000Z"
+  },
+  {
+    "trade_id": "TRD-84092",
+    "symbol": "NIFTY26MAY25000CE",
+    "side": "BUY",
+    "qty": 50,
+    "entry_price": 125.40,
+    "exit_price": 140.20,
+    "pnl": 740.00,
+    "timestamp": "2026-05-25T17:12:00.000Z"
+  },
+  {
+    "trade_id": "TRD-84093",
+    "symbol": "TCS",
+    "side": "SELL",
+    "qty": 20,
+    "entry_price": 3820.00,
+    "exit_price": 3810.00,
+    "pnl": 200.00,
+    "timestamp": "2026-05-25T18:22:00.000Z"
+  }
+]

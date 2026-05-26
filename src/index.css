@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;800&family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* ==========================================================================
+   PREMIUM EYE-SMOOTH OBSIDIAN & JADE COMFORT SYSTEM (GLOBAL STYLES)
+   ========================================================================== */
+
+/* Antialias text and smooth layout scaling to prevent reading fatigue */
+html, body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+/* Custom Soothing Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080c0e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1c2b30;
+  border-radius: 99px;
+  border: 1px solid #080c0e;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #283a41;
+}
+
+/* ==========================================================================
+   SOOTHING OBSIDIAN COLOR TRANSFORMS
+   Globally overrides cold raw blacks with highly sophisticated Matte Obsidian Slate.
+   ========================================================================== */
+
+/* Body/Workspace Main Background */
+.bg-\[\#0b0e10\], .min-h-screen {
+  background-color: #070a0d !important; /* Low-fatigue outer cosmic space matte */
+}
+
+/* Primary Card Panels / Sidebar / Top Headers Background */
+.bg-\[\#0c1012\],
+.bg-\[\#12191c\]\/60,
+.bg-\[\#111\],
+.bg-\[\#0c0c0c\],
+.bg-\[\#0b0b0b\],
+.bg-\[\#090909\] {
+  background-color: #0f1418 !important; /* Extremely elegant, eye-pleasing Matte Obsidian */
+  backdrop-filter: blur(16px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Inner Panels / Search Input Area / Subsector Tabs background */
+.bg-\[\#141c20\],
+.bg-\[\#131313\],
+.bg-\[\#151515\],
+.bg-\[\#101010\] {
+  background-color: #151d21 !important; /* Deep Graphite Ink for crisp text balance */
+}
+
+/* Soft Jade Green indicators for calming active metrics */
+.text-emerald-400, .text-emerald-500 {
+  color: #34d399 !important; /* Calmer, soothing mint green over bright neon */
+}
+.bg-emerald-500\/10 {
+  background-color: rgba(52, 211, 153, 0.08) !important;
+}
+
+/* Soothing Lavender Highlights for alternate widgets */
+.text-purple-400, .text-indigo-400 {
+  color: #a78bfa !important;
+}
+
+/* Red Indicator Soft rose highlight */
+.text-rose-400, .text-rose-500 {
+  color: #f472b6 !important; /* Comfort-rose blush instead of blood red */
+}
+.bg-rose-500\/10 {
+  background-color: rgba(244, 114, 182, 0.08) !important;
+}
+
+/* High-comfort borders, softening container divisions */
+.border-\[\#1c2429\],
+.border-\[\#1b2529\],
+.border-\[\#27343a\],
+.border-\[\#1d272b\],
+.border-\[\#253238\],
+.border-\[\#1c282d\] {
+  border-color: rgba(28, 43, 48, 0.6) !important; /* Smooth steel-slate divider lines */
+}
+
+/* Smooth active status pulsing dots to avoid rapid flashing */
+.animate-pulse {
+  animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite !important;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .4; }
+}
+
+/* Comfort Glow effect on core interactive structures */
+.shadow-glow-soothing {
+  box-shadow: 0 0 16px rgba(52, 211, 153, 0.12);
+}

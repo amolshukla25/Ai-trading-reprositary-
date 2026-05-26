@@ -1,0 +1,6 @@
+{
+  "name": "AITradeX",
+  "description": "Reinforcement Learning Based Autonomous Trading Platform using Gemini API & Kite Gateway Simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
